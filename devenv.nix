@@ -1,5 +1,6 @@
 { pkgs, ... }:
 {
+  imports = [ /workspace/home/devenv.base.nix ];
   name = "linehash";
 
   packages = with pkgs; [
