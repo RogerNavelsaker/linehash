@@ -2,3 +2,5 @@
 .devenv/
 devenv.local.nix
 .direnv/
+.den/.cache
+.den/.gc-root
