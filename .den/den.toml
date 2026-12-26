@@ -1,0 +1,15 @@
+name = "linehash"
+include = ["/workspace/common/main"]
+packages = ["nx.cargo", "nx.gcc", "nx.openssl", "nx.pkg-config", "nx.rustc"]
+
+[env]
+CC = "${nx.gcc}/bin/gcc"
+CXX = "${nx.gcc}/bin/g++"
+RUSTFLAGS = "-C target-cpu=native"
+
+[hooks]
+on_enter = '''
+echo "linehash den active"
+echo "  cargo build --release"
+echo "  cargo test"
+'''
