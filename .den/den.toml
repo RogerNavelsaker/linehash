@@ -1,6 +1,9 @@
 name = "linehash"
-include = ["/workspace/common/main"]
-packages = ["nx.cargo", "nx.gcc", "nx.openssl", "nx.pkg-config", "nx.rustc"]
+include = ["/workspace/common/main", "hub.rust"]
+packages = ["nx.gcc", "nx.openssl", "nx.pkg-config"]
+
+[envs]
+hub = "github:RogerNavelsaker/denhub"
 
 [env]
 CC = "${nx.gcc}/bin/gcc"
